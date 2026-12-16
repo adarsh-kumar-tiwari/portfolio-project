@@ -60,7 +60,7 @@ function Projects() {
                 target="_blank"
                 rel="noreferrer"
               >
-                Live Demo
+                Coming Soon
               </a>
             </div>
           </div>
