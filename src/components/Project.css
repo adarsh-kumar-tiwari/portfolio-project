@@ -1,0 +1,171 @@
+
+.projects {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 80px 30px;
+  box-sizing: border-box;
+  text-align: center;
+  color: white;
+}
+
+.projects h1 {
+  font-size: 38px;
+  margin-bottom: 45px;
+  color: #38bdf8;
+}
+
+.project-container {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.project-card {
+  background: #1e293b;
+  padding: 30px;
+  border-radius: 15px;
+  transition: all 0.3s ease;
+  border: 1px solid rgba(56, 189, 248, 0.2);
+  box-sizing: border-box;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  border-color: #38bdf8;
+  box-shadow: 0 0 20px rgba(56, 189, 248, 0.25);
+}
+
+.project-card h2 {
+  font-size: 23px;
+  margin-bottom: 12px;
+  color: white;
+}
+
+.tech {
+  color: #38bdf8;
+  font-weight: bold;
+  margin-bottom: 15px;
+  font-size: 15px;
+}
+
+.project-card p {
+  color: #cbd5e1;
+  line-height: 1.7;
+  font-size: 16px;
+}
+
+.project-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.project-buttons a {
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  background: #38bdf8;
+  color: #000;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.project-buttons a:hover {
+  transform: scale(1.05);
+  background: #0ea5e9;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .projects {
+    padding: 60px 25px;
+  }
+
+  .projects h1 {
+    font-size: 32px;
+    margin-bottom: 35px;
+  }
+
+  .project-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .project-card {
+    padding: 22px;
+  }
+
+  .project-card h2 {
+    font-size: 20px;
+  }
+
+  .project-card p {
+    font-size: 15px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .projects {
+    padding: 45px 18px;
+  }
+
+  .projects h1 {
+    font-size: 28px;
+    margin-bottom: 28px;
+  }
+
+  .project-container {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .project-card {
+    padding: 22px 18px;
+  }
+
+  .project-card h2 {
+    font-size: 19px;
+  }
+
+  .tech {
+    font-size: 14px;
+  }
+
+  .project-card p {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .project-buttons {
+    gap: 10px;
+  }
+
+  .project-buttons a {
+    padding: 9px 16px;
+    font-size: 14px;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 360px) {
+  .projects {
+    padding: 35px 12px;
+  }
+
+  .project-card {
+    padding: 18px 14px;
+  }
+
+  .projects h1 {
+    font-size: 25px;
+  }
+
+  .project-buttons a {
+    padding: 8px 12px;
+    font-size: 13px;
+  }
+}

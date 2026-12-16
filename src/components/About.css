@@ -1,0 +1,59 @@
+.about {
+  width: 100%;
+  max-width: 900px;
+  margin: 80px auto;
+  padding: 40px 30px;
+  box-sizing: border-box;
+
+  text-align: center;
+  color: white;
+}
+
+.about h1 {
+  font-size: 38px;
+  margin-bottom: 25px;
+  color: #38bdf8;
+}
+
+.about p {
+  font-size: 18px;
+  line-height: 1.8;
+  color: #cbd5e1;
+  max-width: 750px;
+  margin: auto;
+}
+
+/* Tablet */
+
+@media (max-width: 768px) {
+  .about {
+    margin: 50px auto;
+    padding: 30px 20px;
+  }
+
+  .about h1 {
+    font-size: 32px;
+  }
+
+  .about p {
+    font-size: 16px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 480px) {
+  .about {
+    margin: 35px auto;
+    padding: 25px 18px;
+  }
+
+  .about h1 {
+    font-size: 27px;
+  }
+
+  .about p {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+}
