@@ -29,7 +29,10 @@ function Navbar() {
 
         <li><a href="#projects" onClick={() => setMenuOpen(false)}>Projects</a></li>
 
+       <li><a href="#certificates" onClick={() => setMenuOpen(false)}>Certificates</a></li>
+
         <li><a href="#contact" onClick={() => setMenuOpen(false)}>Contact</a></li>
+
 
       </ul>
 

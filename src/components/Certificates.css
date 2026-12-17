@@ -1,0 +1,81 @@
+.certificates {
+  padding: 80px 8%;
+  text-align: center;
+  background: #0f172a;
+  color: #ffffff;
+}
+
+.certificates h2 {
+  font-size: 34px;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.certificate-subtitle {
+  color: #cbd5e1;
+  margin-bottom: 40px;
+}
+
+.certificate-container {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.certificate-card {
+  padding: 28px 22px;
+  border-radius: 14px;
+  background: #1e293b;
+  border: 1px solid #334155;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  transition: 0.3s ease;
+}
+
+.certificate-card:hover {
+  transform: translateY(-6px);
+  border-color: #38bdf8;
+}
+
+.certificate-card h3 {
+  color: #ffffff;
+  font-size: 21px;
+  margin-bottom: 12px;
+}
+
+.certificate-card p {
+  color: #cbd5e1;
+  margin: 8px 0;
+}
+
+.view-certificate {
+  display: inline-block;
+  margin-top: 18px;
+  padding: 11px 22px;
+  background: #38bdf8;
+  color: #0f172a !important;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 7px;
+  transition: 0.3s;
+}
+
+.view-certificate:hover {
+  background: #0ea5e9;
+  color: #ffffff !important;
+}
+
+@media (max-width: 600px) {
+  .certificates {
+    padding: 60px 6%;
+  }
+
+  .certificate-container {
+    grid-template-columns: 1fr;
+  }
+
+  .certificates h2 {
+    font-size: 28px;
+  }
+}

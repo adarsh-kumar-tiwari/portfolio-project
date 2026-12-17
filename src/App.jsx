@@ -6,6 +6,7 @@ import About from "./components/About";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 import Skills from "./components/Skills";
+import Certificates from "./components/Certificates";
 import "./index.css";
 
 function App() {
@@ -14,10 +15,12 @@ function App() {
       <Navbar />
       <Hero />
       <About />
-       <Skills />
+      <Skills />
       <Projects />
+      <Certificates />
       <Contact />
       <Footer />
+      
      
     </>
   );

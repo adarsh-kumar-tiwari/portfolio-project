@@ -2,20 +2,24 @@ import React from "react";
 import "./Skills.css";
 
 function Skills() {
-  const skills = [
-    "HTML",
-    "CSS",
-    "JavaScript",
-    "React",
-    "Node.js",
-    "Express.js",
-    "MongoDB",
-    "Git",
-    "GitHub",
-    "C++",
-    "DSA",
-    "Tailwind CSS",
-  ];
+ const skills = [
+  "C++",
+  "DSA",
+  "OOPs",
+  "HTML",
+  "CSS",
+  "JavaScript",
+  "Tailwind CSS",
+  "React.js",
+  "Node.js",
+  "Express.js",
+  "MongoDB",
+  "REST APIs",
+  "SQL",
+  "Git",
+  "GitHub",
+  "Postman",
+];
 
   return (
     <section className="skills" id="skills">

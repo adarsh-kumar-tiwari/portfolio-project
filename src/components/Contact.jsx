@@ -70,18 +70,18 @@ function Contact() {
           {/* EMAIL */}
           <div className="info-item">
             <FaEnvelope />
-            <a href="mailto:coderadarh4@gmail.com">
-              coderadarh4@gmail.com
+            <a href="mailto:coderadarsh4@gmail.com">
+              coderadarsh4@gmail.com
             </a>
           </div>
 
           {/* PHONE */}
-          <div className="info-item">
+          {/* <div className="info-item">
             <FaPhone />
             <a href="tel:+916201773165">
               +91 6201773165
             </a>
-          </div>
+          </div> */}
 
 
         </div>

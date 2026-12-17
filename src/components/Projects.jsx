@@ -4,12 +4,12 @@ import "./Project.css";
 function Projects() {
   const projectData = [
     {
-  title: "JobVista",
-  desc: "Full Stack MERN Job Portal with Job Seeker, Recruiter and Admin Dashboards, Authentication, Job Posting, Applications and Saved Jobs.",
-  tech: "MongoDB, Express.js, React.js, Node.js",
-  github: "https://github.com/adarsh-kumar-tiwari/JobVista",
-  demo: "Coming Soon",
-},
+      title: "JobVista",
+      desc: "Full Stack MERN Job Portal with Job Seeker, Recruiter and Admin Dashboards, Authentication, Job Posting, Applications and Saved Jobs.",
+      tech: "MongoDB, Express.js, React.js, Node.js",
+      github: "https://github.com/adarsh-kumar-tiwari/JobVista",
+      demo: "Coming Soon",
+    },
     {
       title: "Weather-Dashboard",
       desc: "Real-time weather application with location-based forecasts.",
@@ -22,13 +22,6 @@ function Projects() {
       desc: "Task management application with CRUD operations.",
       tech: "React + Local Storage",
       github: "https://github.com/adarsh-kumar-tiwari/TodoList-App-",
-      demo: "Coming Soon",
-    },
-    {
-      title: "Simple-Calculator",
-      desc: "A basic calculator application with essential operations.",
-      tech: "HTML, CSS, JavaScript",
-      github: "https://github.com/adarsh-kumar-tiwari/Simple-Calculator",
       demo: "Coming Soon",
     },
   ];
@@ -60,7 +53,7 @@ function Projects() {
                 target="_blank"
                 rel="noreferrer"
               >
-                Coming Soon
+                Live Demo - Coming Soon
               </a>
             </div>
           </div>
