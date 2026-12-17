@@ -76,7 +76,7 @@ function Hero() {
 
         </div>
 
-        <a href="/Adarsh-Resume.pdf" download>
+        <a href="/certificates/Adarsh-Resume.pdf" download>
           <button className="cv-btn">
             Download Resume
           </button>
