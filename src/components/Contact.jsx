@@ -76,12 +76,12 @@ function Contact() {
           </div>
 
           {/* PHONE */}
-          <div className="info-item">
+          {/* <div className="info-item">
             <FaPhone />
             <a href="tel:+916201773165">
               +91 6201773165
             </a>
-          </div>
+          </div> */}
 
 
         </div>
